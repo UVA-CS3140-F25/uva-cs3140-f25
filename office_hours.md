@@ -9,9 +9,9 @@ The most up-to-date Office Hours Schedule:
 ## Professor Office Hours
 
 **Prof. Rich Nguyen**
-* Mondays 12:30 pm to 1:30 pm on [Zoom]()
+* Mondays 12:30 pm to 1:30 pm on [Zoom](https://virginia.zoom.us/j/95087608040?pwd=bcNMUaerGOuTNdt7wM4L4AiCfHUMVa.1)
 * Tuesdays 12:30 pm to 1:30 pm in Rice 202
-* Wednesdays 12:30 pm to 1:30 pm on [Zoom]()
+* Wednesdays 12:30 pm to 1:30 pm on [Zoom](https://virginia.zoom.us/j/95087608040?pwd=bcNMUaerGOuTNdt7wM4L4AiCfHUMVa.1)
 * Thursdays 12:30 pm to 1:30 pm in Rice 202
 
 
