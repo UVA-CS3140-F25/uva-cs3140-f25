@@ -37,8 +37,7 @@ Drive Folder:
 ## Staff Information
 **Prof. Rich Nguyen**
 * Mondays and Wednesdays 12:30 pm to 1:30 pm on [Zoom](
-  https://virginia.zoom.us/j/93349649881?pwd=ysPPQT1WjeHGag0FNcRsyybYN6jd7p.1&from=addon
-  )
+  https://virginia.zoom.us/j/95087608040?pwd=bcNMUaerGOuTNdt7wM4L4AiCfHUMVa.1)
 * Tuesdays and Thursdays 12:30 pm to 1:30 pm in Rice 202
 
 Email: [nn4pj@virginia.edu](mailto:nn4pj@virginia.edu)      
