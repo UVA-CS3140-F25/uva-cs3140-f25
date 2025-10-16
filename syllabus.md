@@ -482,11 +482,7 @@ There will be four mastery-based exams during the course, each worth 5% of the c
 
 If you are absent for a mastery-based exam, you will have an opportunity to retake it at the end of the semester.
 
-### Final Exam
-
-In lieu of a final, you can re-take up to three (3) mastery-based exams and receive an updated grade. Retakes can only help your grade.
-
-UVA has strict final exam policies. As such, we cannot grant make-ups or alternative exam time.  
+You can re-take one mastery-based exam and receive an updated grade. Retakes can only help your grade.
 
 ### Exam Rules
 
