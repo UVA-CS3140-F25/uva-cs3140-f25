@@ -254,8 +254,8 @@ _There is **no** grading rounding_.
 
 Grading in this class will be based one:
 * Homework Assignments (6) - 60%  
-	* 10% each for HW 1 through 5 
-    * HW6 as a Final Project 
+	* 8% each for HW 1 through 5 
+    * HW6 as a Final Project (20%)
 * Quizzes (14) - 10%
 	* The four lowest quiz grades will be dropped
 * Mastery-based Exams (3) - 30% (10% each)
